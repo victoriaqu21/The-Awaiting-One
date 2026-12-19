@@ -1,10 +1,10 @@
 /* Starter styles: change fonts, colors, and spacing to make it yours. */
 :root {
-  --bg: #ffffff;
-  --text: #1a1a1a;
-  --link: #0b4fd6;
-  --link-hover: #ffffff;
-  --link-hover-bg: #0b4fd6;
+  --bg: #000000;
+  --text: #ff0000;
+  --link: #ff0000;
+  --link-hover: #ff0000;
+  --link-hover-bg: #660000;
   --font: Georgia, "Times New Roman", serif;
 }
 
@@ -34,8 +34,8 @@ img {
   width: 100%;
   height: auto;
   min-height: 12rem;   /* keeps an empty slot visible until you add a photo */
-  background: #eee;
-  border: 1px dashed #bbb;
+  background: #ff0000;
+  border: 1px dashed #ff0000;
 }
 
 figcaption { font-size: 0.9rem; color: #666; margin-top: 0.4rem; }
