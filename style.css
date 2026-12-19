@@ -1,0 +1,62 @@
+/* Starter styles: change fonts, colors, and spacing to make it yours. */
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --link: #0b4fd6;
+  --link-hover: #ffffff;
+  --link-hover-bg: #0b4fd6;
+  --font: Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 5rem;
+}
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1.5rem; }
+
+figure { margin: 0 0 1.5rem; }
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 12rem;   /* keeps an empty slot visible until you add a photo */
+  background: #eee;
+  border: 1px dashed #bbb;
+}
+
+figcaption { font-size: 0.9rem; color: #666; margin-top: 0.4rem; }
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+.choices a {
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--link);
+  color: var(--link);
+  text-decoration: none;
+}
+
+.choices a:hover,
+.choices a:focus-visible {
+  background: var(--link-hover-bg);
+  color: var(--link-hover);
+  outline: none;
+}
